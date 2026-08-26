@@ -1,0 +1,13 @@
+{
+  "name": "study-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "start": "concurrently -n server,client -c blue,magenta \"npm start --workspace server\" \"npm run dev --workspace client\"",
+    "dev": "npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
