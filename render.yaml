@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: study-assistant-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: MODEL
+        value: openai/gpt-oss-120b
+      - key: CLIENT_ORIGIN
+        sync: false
